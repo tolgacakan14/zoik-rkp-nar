@@ -1,6 +1,6 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-09T15:41:31.649Z",
+  "retrievedAt": "2026-12-09T16:32:06.953Z",
   "groups": [
     {
       "category": "Espresso Bar",
@@ -585,7 +585,7 @@
         },
         {
           "name": "Ravioli",
-          "price": 450,
+          "price": 470,
           "description": "",
           "image": "https://img.gopos.com.tr/1/596a4fbe-9932-4b16-818d-a83e9c632d10.webp",
           "id": "gopos-makarna-manti-ravioli"
