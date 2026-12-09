@@ -1,6 +1,6 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-09T15:00:59.757Z",
+  "retrievedAt": "2026-12-09T15:21:14.730Z",
   "groups": [
     {
       "category": "Espresso Bar",
@@ -563,6 +563,13 @@
       "section": "Yiyecekler",
       "items": [
         {
+          "name": "5 Peynirli Tortellini",
+          "price": 450,
+          "description": "",
+          "image": "https://img.gopos.com.tr/5L13gNcyZE/3641ad16-3c27-43b2-bfcf-08fe8a63102a.webp",
+          "id": "gopos-makarna-manti-5-peynirli-tortellini"
+        },
+        {
           "name": "Fettucini Alfredo",
           "price": 450,
           "description": "Alfredo sos, tavuk, mantar",
@@ -630,6 +637,13 @@
           "description": "",
           "image": null,
           "id": "gopos-tatlilar-waffle"
+        },
+        {
+          "name": "Churros",
+          "price": 350,
+          "description": "",
+          "image": "https://img.gopos.com.tr/1/dd0cd281-72d2-45cb-b892-f0bac61a7fa4.webp",
+          "id": "gopos-tatlilar-churros"
         }
       ]
     },
