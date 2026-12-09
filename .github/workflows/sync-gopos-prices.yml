@@ -10,12 +10,24 @@ permissions:
 
 concurrency:
   group: gopos-price-sync
-  cancel-in-progress: false
+  # A run now watches for hours, so a queued one would wait that long. Let a new
+  # run replace the watcher instead: an urgent manual run then takes effect in a
+  # minute, and a cancelled check costs nothing because the next one repeats it.
+  cancel-in-progress: true
+
+env:
+  # GitHub starts a scheduled run two or three times a day whatever the cron
+  # above asks for, which left gaps of up to a day between menu checks. Minutes
+  # are free on a public repository, so one run now stays alive and keeps
+  # looking instead of exiting after a single look. Lower IZLEME_SURESI_DK to
+  # shorten a run; the ceiling is GitHub's 6-hour limit on a single job.
+  KONTROL_ARALIGI_DK: 10
+  IZLEME_SURESI_DK: 300
 
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -36,16 +48,48 @@ jobs:
             echo "Chromium açılmadı, sistem bağımlılıkları kuruluyor."
             npx playwright install --with-deps chromium
           fi
-      - name: GoPOS menüsünü al
-        run: node scripts/sync-gopos-prices.mjs
-      - name: Değişiklik varsa yayınla
+      - name: GoPOS'u izle ve değişiklikleri yayınla
         run: |
-          if git diff --quiet -- data/menu.json data/gopos-prices.json; then
-            echo "Menü veya fiyat değişikliği yok."
-            exit 0
-          fi
+          set -u
           git config user.name "zoi-menu-sync"
           git config user.email "actions@users.noreply.github.com"
-          git add data/menu.json data/gopos-prices.json
-          git commit -m "Sync visible menu from GoPOS"
-          git push
+          aralik_sn=$(( KONTROL_ARALIGI_DK * 60 ))
+          bitis=$(( $(date +%s) + IZLEME_SURESI_DK * 60 ))
+          tur=0; yayin=0; hata=0
+          while :; do
+            tur=$(( tur + 1 ))
+            if node scripts/sync-gopos-prices.mjs; then
+              if ! git diff --quiet -- data/menu.json data/gopos-prices.json; then
+                git add data/menu.json data/gopos-prices.json
+                git commit -m "Sync visible menu from GoPOS"
+                if git push; then
+                  yayin=$(( yayin + 1 ))
+                else
+                  echo "Tur $tur: push reddedildi, araya başka bir commit girmiş olabilir. Birleştirilip tekrar denenecek."
+                  if git pull --rebase --autostash origin main && git push; then
+                    yayin=$(( yayin + 1 ))
+                  else
+                    echo "Tur $tur: ikinci deneme de başarısız, bu tur atlanıyor."
+                    hata=$(( hata + 1 ))
+                    git reset --hard origin/main
+                  fi
+                fi
+              fi
+            else
+              # GoPOS birkaç dakikalığına erişilemez olabilir. Tek bir tur
+              # yüzünden izlemeyi bitirmek, bir sonraki çalışmaya kadar menüyü
+              # kör bırakır; bu yüzden sayıp devam ediyoruz.
+              echo "Tur $tur: GoPOS okunamadı."
+              hata=$(( hata + 1 ))
+              git checkout -- data/menu.json data/gopos-prices.json 2>/dev/null || true
+            fi
+            [ "$(date +%s)" -ge "$bitis" ] && break
+            sleep "$aralik_sn"
+          done
+          echo "İzleme bitti: $tur kontrol, $yayin yayın, $hata başarısız tur."
+          # Tek tük hata geçici bir erişim sorunudur. Turların yarısından fazlası
+          # bozuksa gerçek bir arıza vardır; çalışma hata versin ki bildirim gelsin.
+          if [ "$hata" -gt $(( tur / 2 )) ]; then
+            echo "Turların yarısından fazlası başarısız oldu."
+            exit 1
+          fi
