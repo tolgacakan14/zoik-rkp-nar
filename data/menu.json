@@ -1,6 +1,6 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-09T15:31:22.847Z",
+  "retrievedAt": "2026-12-09T15:41:31.649Z",
   "groups": [
     {
       "category": "Espresso Bar",
@@ -642,7 +642,7 @@
           "name": "Waffle",
           "price": 380,
           "description": "",
-          "image": null,
+          "image": "https://img.gopos.com.tr/5L13gNcyZE/e7f154d1-6aab-4944-b3f4-1ab49c866ccc.webp",
           "id": "gopos-tatlilar-waffle"
         },
         {
