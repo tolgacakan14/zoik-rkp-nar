@@ -615,16 +615,14 @@
           "price": 360,
           "description": "Katman katman krema ve çikolata sosu; üzerinde gofret kırıkları, Oreo ve çilek.",
           "image": "/products/julide.webp",
-          "id": "gopos-tatlilar-julide",
-          "priceOverride": 360
+          "id": "gopos-tatlilar-julide"
         },
         {
           "name": "Kruvasan",
           "price": 360,
           "description": "Tereyağlı kruvasanın arası krema, çilek ve muz; üzerine çikolata sosu ve gofret kırıkları.",
           "image": "/products/zoi-kruvasan.webp",
-          "id": "gopos-tatlilar-kuruvasan",
-          "nameOverride": "Kruvasan"
+          "id": "gopos-tatlilar-kuruvasan"
         }
       ]
     },
