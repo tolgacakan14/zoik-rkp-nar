@@ -1,6 +1,6 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-09T16:32:06.953Z",
+  "retrievedAt": "2026-12-10T18:59:18.465Z",
   "groups": [
     {
       "category": "Espresso Bar",
@@ -596,20 +596,6 @@
       "category": "Tatlılar",
       "section": "Tatlılar",
       "items": [
-        {
-          "name": "San Sebastian",
-          "price": 370,
-          "description": "",
-          "image": "/products/49-v3.webp",
-          "id": "49"
-        },
-        {
-          "name": "Tiramisu",
-          "price": 390,
-          "description": "",
-          "image": "/products/50-v3.webp",
-          "id": "50"
-        },
         {
           "name": "Browni",
           "price": 390,
