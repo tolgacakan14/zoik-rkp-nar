@@ -1,6 +1,6 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-10T18:59:18.465Z",
+  "retrievedAt": "2026-12-16T15:13:59.430Z",
   "groups": [
     {
       "category": "Espresso Bar",
@@ -8,91 +8,91 @@
       "items": [
         {
           "name": "Espresso",
-          "price": 160,
+          "price": 170,
           "description": "",
           "image": "/products/1.webp",
           "id": "1"
         },
         {
           "name": "Americano",
-          "price": 200,
+          "price": 220,
           "description": "",
           "image": "/products/2.webp",
           "id": "2"
         },
         {
           "name": "Türk Kahvesi",
-          "price": 170,
+          "price": 180,
           "description": "",
           "image": "/products/3.webp",
           "id": "3"
         },
         {
           "name": "Cafe Latte",
-          "price": 240,
+          "price": 250,
           "description": "",
           "image": "/products/4.webp",
           "id": "4"
         },
         {
           "name": "Tahinli Latte",
-          "price": 260,
+          "price": 270,
           "description": "",
           "image": "/products/5.webp",
           "id": "5"
         },
         {
           "name": "Piccolo Latte",
-          "price": 210,
+          "price": 220,
           "description": "",
           "image": "/products/6.png",
           "id": "6"
         },
         {
           "name": "Flat White",
-          "price": 240,
+          "price": 250,
           "description": "",
           "image": "/products/7.webp",
           "id": "7"
         },
         {
           "name": "Cortado",
-          "price": 220,
+          "price": 230,
           "description": "",
           "image": "/products/8.png",
           "id": "8"
         },
         {
           "name": "Cappuccino",
-          "price": 220,
+          "price": 230,
           "description": "",
           "image": "/products/9.webp",
           "id": "9"
         },
         {
           "name": "Mocha",
-          "price": 240,
+          "price": 250,
           "description": "",
           "image": "/products/10.webp",
           "id": "10"
         },
         {
           "name": "White Chocolate Mocha",
-          "price": 260,
+          "price": 270,
           "description": "",
           "image": "/products/11.webp",
           "id": "11"
         },
         {
           "name": "Filtre Kahve",
-          "price": 220,
+          "price": 230,
           "description": "",
           "image": "/products/12.webp",
           "id": "12"
         },
         {
           "name": "Macchiato",
-          "price": 180,
+          "price": 190,
           "description": "",
           "image": "/products/13.webp",
           "id": "13"
@@ -105,49 +105,49 @@
       "items": [
         {
           "name": "Zebra Mocha",
-          "price": 260,
+          "price": 270,
           "description": "",
           "image": "/products/14.png",
           "id": "14"
         },
         {
           "name": "Caffe Miel",
-          "price": 280,
+          "price": 290,
           "description": "",
           "image": "/products/15.webp",
           "id": "15"
         },
         {
           "name": "Crazy Mocha",
-          "price": 260,
+          "price": 270,
           "description": "",
           "image": "/products/16.png",
           "id": "16"
         },
         {
           "name": "Raspberry Mocha",
-          "price": 260,
+          "price": 270,
           "description": "",
           "image": "/products/17.png",
           "id": "17"
         },
         {
           "name": "Sıcak Çikolata",
-          "price": 230,
+          "price": 250,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/31a02782-ab84-4e98-9664-1ed64e15be37.webp",
           "id": "gopos-zoi-bar-sicak-cikolata"
         },
         {
           "name": "Sahlep",
-          "price": 250,
+          "price": 260,
           "description": "Tarçın dokunuşuyla sıcak ve kremamsı.",
           "image": "/products/sahlep-zoi.png",
           "id": "manual-sahlep"
         },
         {
           "name": "Sıcak Beyaz Çikolata",
-          "price": 250,
+          "price": 260,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/86804334-55d0-4da2-814f-7bb903cf2be0.webp",
           "id": "gopos-zoi-bar-sicak-beyaz-cikolata"
@@ -167,7 +167,7 @@
         },
         {
           "name": "Ice Americano",
-          "price": 270,
+          "price": 280,
           "description": "",
           "image": "/products/19.png",
           "id": "19"
@@ -181,7 +181,7 @@
         },
         {
           "name": "Ice Filtre",
-          "price": 280,
+          "price": 290,
           "description": "",
           "image": "/products/21.png",
           "id": "21"
@@ -215,14 +215,14 @@
       "items": [
         {
           "name": "Matcha Latte",
-          "price": 280,
+          "price": 290,
           "description": "İsteğe Bağlı ; Çilek , Vanilya , Yaban Mersini",
           "image": "/products/26.png",
           "id": "26"
         },
         {
           "name": "Ice Matcha Latte",
-          "price": 280,
+          "price": 290,
           "description": "İsteğe Bağlı ; Çilek , Vanilya veya Yaban Mersini",
           "image": "/products/27.png",
           "id": "27"
@@ -235,56 +235,56 @@
       "items": [
         {
           "name": "White Purée",
-          "price": 320,
+          "price": 330,
           "description": "Kadifemsi dokusu ve zarif meyve notalarıyla öne çıkan, dengeli ve ferahlatıcı bir imza kokteyl",
           "image": "/products/28-v3.webp",
           "id": "28"
         },
         {
           "name": "Chili",
-          "price": 320,
+          "price": 330,
           "description": "Çarkıfelek, Turunç, Arnavut Biberi. Baharatın cesur dokunuşunu ferah notalarla buluşturan, karakteri güçlü bir imza kokteyl.",
           "image": "/products/29-v3.webp",
           "id": "29"
         },
         {
           "name": "Velvet Kiss",
-          "price": 300,
+          "price": 330,
           "description": "Orman meyveleri ve limon",
           "image": "/products/30-v2.webp",
           "id": "30"
         },
         {
           "name": "Kuzu Kulağı",
-          "price": 300,
+          "price": 330,
           "description": "Yeşil Elma , Kuzu Kulağı ve Limon",
           "image": "/products/31-v2.webp",
           "id": "31"
         },
         {
           "name": "Redbull Mojito",
-          "price": 340,
+          "price": 350,
           "description": "Esmer Şeker , Nane , Lime ve Redbull",
           "image": "/products/32-v2.webp",
           "id": "32"
         },
         {
           "name": "Berry Hibiscus",
-          "price": 300,
+          "price": 310,
           "description": "Hibiscus Çayı ve Orman Meyveleri",
           "image": "/products/33-v2.webp",
           "id": "33"
         },
         {
           "name": "Cool Lime",
-          "price": 300,
+          "price": 310,
           "description": "Lime özü ve Su",
           "image": "/products/34-v2.webp",
           "id": "34"
         },
         {
           "name": "Creamy Brezilian Lemonade",
-          "price": 300,
+          "price": 310,
           "description": "Limon ve Yoğunlaştırılmış Süt",
           "image": "/products/35-v2.webp",
           "id": "35"
@@ -352,28 +352,28 @@
         },
         {
           "name": "Ihlamur",
-          "price": 220,
+          "price": 230,
           "description": "Yumuşak içimli, sıcak bitki çayı.",
           "image": "/products/ihlamur-zoi.png",
           "id": "manual-ihlamur"
         },
         {
           "name": "Kış Çayı",
-          "price": 220,
+          "price": 230,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/78a2ded5-2e94-49f9-a1b2-f5fa7cbada3e.webp",
           "id": "gopos-tea-pot-kis-cayi"
         },
         {
           "name": "Ada Çayı",
-          "price": 220,
+          "price": 230,
           "description": "",
           "image": "https://img.gopos.com.tr/1/cf5102c1-3fc0-4b0e-b93f-c370fa15a62f.webp",
           "id": "gopos-tea-pot-ada-cayi"
         },
         {
           "name": "Nane Limon",
-          "price": 220,
+          "price": 240,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/a4c4ac19-bf25-49f0-9b29-3a195ff83188.webp",
           "id": "gopos-tea-pot-nane-limon"
@@ -386,42 +386,42 @@
       "items": [
         {
           "name": "Soda",
-          "price": 110,
+          "price": 120,
           "description": "",
           "image": "/products/61-v2.webp",
           "id": "61"
         },
         {
           "name": "Soda + Limon",
-          "price": 130,
+          "price": 140,
           "description": "",
           "image": "/products/62-v2.webp",
           "id": "62"
         },
         {
           "name": "Churchill",
-          "price": 140,
+          "price": 150,
           "description": "",
           "image": "/products/63-v2.webp",
           "id": "63"
         },
         {
           "name": "Avşar",
-          "price": 120,
+          "price": 130,
           "description": "",
           "image": "/products/64-v2.webp",
           "id": "64"
         },
         {
           "name": "Coca Cola",
-          "price": 130,
+          "price": 140,
           "description": "",
           "image": "/products/65-v2.webp",
           "id": "65"
         },
         {
           "name": "Coca Cola Zero",
-          "price": 130,
+          "price": 140,
           "description": "",
           "image": "/products/66-v2.webp",
           "id": "66"
@@ -442,35 +442,35 @@
         },
         {
           "name": "Redbull",
-          "price": 260,
+          "price": 270,
           "description": "",
           "image": "/products/69-v2.webp",
           "id": "69"
         },
         {
           "name": "Limonata",
-          "price": 190,
+          "price": 200,
           "description": "",
           "image": "/products/70-v2.webp",
           "id": "70"
         },
         {
           "name": "Cappy",
-          "price": 140,
+          "price": 150,
           "description": "",
           "image": "/products/71-v2.webp",
           "id": "71"
         },
         {
           "name": "Ice Tea",
-          "price": 140,
+          "price": 150,
           "description": "",
           "image": "/products/72-v2.webp",
           "id": "72"
         },
         {
           "name": "Su",
-          "price": 75,
+          "price": 85,
           "description": "",
           "image": "/products/73-v2.webp",
           "id": "73"
@@ -490,14 +490,14 @@
       "items": [
         {
           "name": "Serpme Kahvaltı",
-          "price": 500,
+          "price": 520,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/921d9ea6-02e6-47d9-87f3-02da06203cb7.webp",
           "id": "gopos-kahvalti-serpme-kahvalti"
         },
         {
           "name": "Tabak Kahvaltı",
-          "price": 375,
+          "price": 395,
           "description": "",
           "image": "https://img.gopos.com.tr/1/42d72e0c-5ee1-4a50-a0ac-487df3086b23.webp",
           "id": "gopos-kahvalti-tabak-kahvalti"
@@ -510,14 +510,14 @@
       "items": [
         {
           "name": "Bol Kaşarlı",
-          "price": 320,
+          "price": 330,
           "description": "Bazlama ekmeği, taze kaşar peyniri. Yanında patates kızartması ve turşu ile.",
           "image": "/products/41-v3.webp",
           "id": "41"
         },
         {
           "name": "Geleneksel Sucuklu Kaşarlı",
-          "price": 360,
+          "price": 370,
           "description": "Bazlama ekmeği, sucuk, taze kaşar. Yanında patates kızartması ve turşu ile.",
           "image": "/products/42-v3.webp",
           "id": "42"
@@ -537,21 +537,21 @@
       "items": [
         {
           "name": "Combo Tabağı",
-          "price": 500,
+          "price": 510,
           "description": "Patates kızartması, çıtır tavuk parçaları, soğan halkası, mozarella sticks",
           "image": "/products/44-v3.webp",
           "id": "44"
         },
         {
           "name": "Patates Kızartması",
-          "price": 300,
+          "price": 310,
           "description": "",
           "image": "/products/45-v3.webp",
           "id": "45"
         },
         {
           "name": "Çıpçıtır Tavuk Patates",
-          "price": 440,
+          "price": 450,
           "description": "",
           "image": "/products/46-v3.webp",
           "id": "46"
@@ -564,28 +564,28 @@
       "items": [
         {
           "name": "5 Peynirli Tortellini",
-          "price": 450,
+          "price": 460,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/3641ad16-3c27-43b2-bfcf-08fe8a63102a.webp",
           "id": "gopos-makarna-manti-5-peynirli-tortellini"
         },
         {
           "name": "Fettucini Alfredo",
-          "price": 450,
+          "price": 460,
           "description": "Alfredo sos, tavuk, mantar",
           "image": "/products/47-v3.webp",
           "id": "47"
         },
         {
           "name": "Zoi Special Çıtır Mantı",
-          "price": 480,
+          "price": 490,
           "description": "Zoi özel ev yapımı mantı. Süzme yoğurt, kırmızı&yeşil yağ ile.",
           "image": "/products/48-v3.webp",
           "id": "48"
         },
         {
           "name": "Ravioli",
-          "price": 470,
+          "price": 480,
           "description": "",
           "image": "https://img.gopos.com.tr/1/596a4fbe-9932-4b16-818d-a83e9c632d10.webp",
           "id": "gopos-makarna-manti-ravioli"
@@ -598,42 +598,42 @@
       "items": [
         {
           "name": "Browni",
-          "price": 390,
+          "price": 400,
           "description": "Arası beyaz çikolata üstü ise belçika çikolatası sosu ile servis edilir",
           "image": "/products/51-v2.webp",
           "id": "51"
         },
         {
           "name": "Zoi Profiterol",
-          "price": 390,
+          "price": 400,
           "description": "",
           "image": "/products/52-v2.webp",
           "id": "52"
         },
         {
           "name": "Jülide",
-          "price": 370,
+          "price": 380,
           "description": "Katman katman krema ve çikolata sosu; üzerinde gofret kırıkları, Oreo ve çilek.",
           "image": "/products/julide.webp",
           "id": "gopos-tatlilar-julide"
         },
         {
           "name": "Kruvasan",
-          "price": 360,
+          "price": 370,
           "description": "Tereyağlı kruvasanın arası krema, çilek ve muz; üzerine çikolata sosu ve gofret kırıkları.",
           "image": "/products/zoi-kruvasan.webp",
           "id": "gopos-tatlilar-kuruvasan"
         },
         {
           "name": "Waffle",
-          "price": 380,
+          "price": 390,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/e7f154d1-6aab-4944-b3f4-1ab49c866ccc.webp",
           "id": "gopos-tatlilar-waffle"
         },
         {
           "name": "Churros",
-          "price": 350,
+          "price": 360,
           "description": "",
           "image": "https://img.gopos.com.tr/1/dd0cd281-72d2-45cb-b892-f0bac61a7fa4.webp",
           "id": "gopos-tatlilar-churros"
@@ -659,7 +659,7 @@
       "items": [
         {
           "name": "Şarjmatik",
-          "price": 100,
+          "price": 110,
           "description": "",
           "image": "/products/76-v2.webp",
           "id": "76"
