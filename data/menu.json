@@ -1,24 +1,31 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-16T15:13:59.430Z",
+  "retrievedAt": "2026-12-22T23:11:49.965Z",
   "groups": [
     {
       "category": "Espresso Bar",
       "section": "İçecekler",
       "items": [
         {
-          "name": "Espresso",
-          "price": 170,
-          "description": "",
-          "image": "/products/1.webp",
-          "id": "1"
-        },
-        {
           "name": "Americano",
-          "price": 220,
+          "price": 230,
           "description": "",
           "image": "/products/2.webp",
           "id": "2"
+        },
+        {
+          "name": "Tahinli Latte",
+          "price": 270,
+          "description": "",
+          "image": "/products/5.webp",
+          "id": "5"
+        },
+        {
+          "name": "Espresso",
+          "price": 175,
+          "description": "",
+          "image": "/products/1.webp",
+          "id": "1"
         },
         {
           "name": "Türk Kahvesi",
@@ -35,29 +42,22 @@
           "id": "4"
         },
         {
-          "name": "Tahinli Latte",
-          "price": 270,
-          "description": "",
-          "image": "/products/5.webp",
-          "id": "5"
-        },
-        {
           "name": "Piccolo Latte",
-          "price": 220,
+          "price": 240,
           "description": "",
           "image": "/products/6.png",
           "id": "6"
         },
         {
           "name": "Flat White",
-          "price": 250,
+          "price": 270,
           "description": "",
           "image": "/products/7.webp",
           "id": "7"
         },
         {
           "name": "Cortado",
-          "price": 230,
+          "price": 240,
           "description": "",
           "image": "/products/8.png",
           "id": "8"
