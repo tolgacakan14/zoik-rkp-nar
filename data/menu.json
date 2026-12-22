@@ -1,6 +1,6 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-22T23:11:49.965Z",
+  "retrievedAt": "2026-12-22T23:21:57.795Z",
   "groups": [
     {
       "category": "Espresso Bar",
@@ -29,7 +29,7 @@
         },
         {
           "name": "Türk Kahvesi",
-          "price": 180,
+          "price": 190,
           "description": "",
           "image": "/products/3.webp",
           "id": "3"
@@ -133,14 +133,14 @@
         },
         {
           "name": "Sıcak Çikolata",
-          "price": 250,
+          "price": 260,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/31a02782-ab84-4e98-9664-1ed64e15be37.webp",
           "id": "gopos-zoi-bar-sicak-cikolata"
         },
         {
           "name": "Sahlep",
-          "price": 260,
+          "price": 270,
           "description": "Tarçın dokunuşuyla sıcak ve kremamsı.",
           "image": "/products/sahlep-zoi.png",
           "id": "manual-sahlep"
@@ -345,35 +345,35 @@
       "items": [
         {
           "name": "Türk Çayı",
-          "price": 90,
+          "price": 95,
           "description": "",
           "image": "/products/60-v2.webp",
           "id": "60"
         },
         {
           "name": "Ihlamur",
-          "price": 230,
+          "price": 250,
           "description": "Yumuşak içimli, sıcak bitki çayı.",
           "image": "/products/ihlamur-zoi.png",
           "id": "manual-ihlamur"
         },
         {
           "name": "Kış Çayı",
-          "price": 230,
+          "price": 250,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/78a2ded5-2e94-49f9-a1b2-f5fa7cbada3e.webp",
           "id": "gopos-tea-pot-kis-cayi"
         },
         {
           "name": "Ada Çayı",
-          "price": 230,
+          "price": 250,
           "description": "",
           "image": "https://img.gopos.com.tr/1/cf5102c1-3fc0-4b0e-b93f-c370fa15a62f.webp",
           "id": "gopos-tea-pot-ada-cayi"
         },
         {
           "name": "Nane Limon",
-          "price": 240,
+          "price": 250,
           "description": "",
           "image": "https://img.gopos.com.tr/5L13gNcyZE/a4c4ac19-bf25-49f0-9b29-3a195ff83188.webp",
           "id": "gopos-tea-pot-nane-limon"
@@ -414,35 +414,35 @@
         },
         {
           "name": "Coca Cola",
-          "price": 140,
+          "price": 150,
           "description": "",
           "image": "/products/65-v2.webp",
           "id": "65"
         },
         {
           "name": "Coca Cola Zero",
-          "price": 140,
+          "price": 150,
           "description": "",
           "image": "/products/66-v2.webp",
           "id": "66"
         },
         {
           "name": "Sprite",
-          "price": 140,
+          "price": 150,
           "description": "",
           "image": "/products/67-v2.webp",
           "id": "67"
         },
         {
           "name": "Fanta",
-          "price": 140,
+          "price": 150,
           "description": "",
           "image": "/products/68-v2.webp",
           "id": "68"
         },
         {
           "name": "Redbull",
-          "price": 270,
+          "price": 250,
           "description": "",
           "image": "/products/69-v2.webp",
           "id": "69"
@@ -470,7 +470,7 @@
         },
         {
           "name": "Su",
-          "price": 85,
+          "price": 90,
           "description": "",
           "image": "/products/73-v2.webp",
           "id": "73"
@@ -510,21 +510,21 @@
       "items": [
         {
           "name": "Bol Kaşarlı",
-          "price": 330,
+          "price": 370,
           "description": "Bazlama ekmeği, taze kaşar peyniri. Yanında patates kızartması ve turşu ile.",
           "image": "/products/41-v3.webp",
           "id": "41"
         },
         {
           "name": "Geleneksel Sucuklu Kaşarlı",
-          "price": 370,
+          "price": 390,
           "description": "Bazlama ekmeği, sucuk, taze kaşar. Yanında patates kızartması ve turşu ile.",
           "image": "/products/42-v3.webp",
           "id": "42"
         },
         {
           "name": "Balkan Tost",
-          "price": 390,
+          "price": 400,
           "description": "Bazlama ekmeği, balkan sos, labne peyniri, kaşar ve kasap sucuk, kuru et. Yanında patates kızartması ve turşu ile.",
           "image": "/products/43-v3.webp",
           "id": "43"
@@ -544,7 +544,7 @@
         },
         {
           "name": "Patates Kızartması",
-          "price": 310,
+          "price": 330,
           "description": "",
           "image": "/products/45-v3.webp",
           "id": "45"
