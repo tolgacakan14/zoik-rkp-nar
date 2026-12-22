@@ -1,6 +1,6 @@
 {
   "source": "https://zoikirkpinar.gopos.com.tr/web-qr-menu",
-  "retrievedAt": "2026-12-22T23:21:57.795Z",
+  "retrievedAt": "2026-12-22T23:32:04.978Z",
   "groups": [
     {
       "category": "Espresso Bar",
@@ -612,14 +612,14 @@
         },
         {
           "name": "Jülide",
-          "price": 380,
+          "price": 390,
           "description": "Katman katman krema ve çikolata sosu; üzerinde gofret kırıkları, Oreo ve çilek.",
           "image": "/products/julide.webp",
           "id": "gopos-tatlilar-julide"
         },
         {
           "name": "Kruvasan",
-          "price": 370,
+          "price": 380,
           "description": "Tereyağlı kruvasanın arası krema, çilek ve muz; üzerine çikolata sosu ve gofret kırıkları.",
           "image": "/products/zoi-kruvasan.webp",
           "id": "gopos-tatlilar-kuruvasan"
